@@ -1,4 +1,8 @@
-## Typy napisov ktore od seba chceme vizualne odlisit
+# 1. iteracia
+
+ciel: pouzivatel mapy je turista
+
+### Typy napisov ktore od seba chceme vizualne odlisit
 
 * nazov mesta (city, town)
 * nazov obce (village)
