@@ -19,7 +19,8 @@ pouzivame regular pismo (nie italic).
 pouzivame PT Sans Italic, a kombinaciou `fill`, `haloFill` a velkosti pisma dosiahneme odlisenie
 
 * nazov vrchu - tmavy text, sede halo
-* nazov rozcestniku - tmavy text, svetlozelene halo
+* nazov tur. rozcestniku - tmavy text, svetlozelene halo
+* nazov cyklo. rozcestniky - tmavy text, svetlozelene halo (TODO - mohol by mat svetlozlte halo)
 * nazov doliny - TODO
 * nazov "vodnej veci" (nadrz, studnicka, potok) - tmavy text, svetlomodre halo
 * nazov chranenej oblasti - tmavozeleny text, biele halo
