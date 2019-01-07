@@ -10,7 +10,7 @@ pouzivame PT Sans Narrow Bold
 
 * nazov mesta (city, town) -- uppercase
 * nazov obce (village) -- uppercase
-* nazov casti obce (suburb, hamlet) - capitalized
+* nazov casti obce (suburb, hamlet)
 
 #### tykajuce sa turistiky:
 
