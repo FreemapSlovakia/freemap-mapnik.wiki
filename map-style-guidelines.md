@@ -20,7 +20,7 @@ pouzivame PT Sans Italic, a kombinaciou `fill`, `haloFill` a velkosti pisma dosi
 
 * nazov vrchu - tmavy text, sede halo
 * nazov tur. rozcestniku - tmavy text, svetlozelene halo
-* nazov cyklo. rozcestniky - tmavy text, svetlozelene halo (TODO - mohol by mat svetlozlte halo)
+* nazov cyklo. rozcestniku - tmavy text, svetlozelene halo (TODO - mohol by mat svetlozlte halo)
 * nazov doliny - TODO
 * nazov "vodnej veci" (nadrz, studnicka, potok) - tmavy text, svetlomodre halo
 * nazov chranenej oblasti - tmavozeleny text, biele halo
