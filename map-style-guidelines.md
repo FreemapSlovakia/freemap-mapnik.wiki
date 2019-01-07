@@ -6,11 +6,11 @@ ciel: pouzivatel mapy je turista
 
 #### vytvorene ludmi
 
-pouzivame PT Sans Narrow Bold
+pouzivame regular pismo (nie italic).
 
-* nazov mesta (city, town) -- uppercase
-* nazov obce (village) -- uppercase
-* nazov casti obce (suburb, hamlet)
+* nazov mesta (city, town) -- PT Sans Narrow Bold, uppercase
+* nazov obce (village) -- PT Sans Narrow Bold, uppercase
+* nazov casti obce (suburb, hamlet) - PT Sans Narrow Bold
 * nazov ulice - TODO
 * nazov obchodu, krcmy - TODO
 
