@@ -11,6 +11,8 @@ pouzivame PT Sans Narrow Bold
 * nazov mesta (city, town) -- uppercase
 * nazov obce (village) -- uppercase
 * nazov casti obce (suburb, hamlet)
+* nazov ulice - TODO
+* nazov obchodu, krcmy - TODO
 
 #### tykajuce sa turistiky:
 
